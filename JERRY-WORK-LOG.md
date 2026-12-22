@@ -110,6 +110,13 @@ hallsplumbingva@gmail.com · Virginia LLC since Aug 2013 · Google: 4.6 stars, 9
   built into the page (styles.css removed); phones keep fonts a year and images 30 days.
 - Phone speed score (Lighthouse, live site): **79 -> 96 to 97**. Main text shows in about 2.5 s (was 4.3 s).
   Nothing about the look changed.
+- **Site fixes (same day):** made-up addresses now show a real "page not found" page with a call
+  button (before, every made-up address showed the homepage, which Google counts as junk pages).
+  Work files (assets-src photos, an old logo file, .gitignore) are hidden from the public site.
+  Footer gray text made brighter so it's easy to read. Live scores: speed 97, accessibility 100,
+  best practices 100, SEO 100.
+- The Google ownership file redirects to the same address without ".html". That is normal on this
+  host and has been that way since 15 Dec; Search Console verified fine. Leave it.
 
 ---
 
