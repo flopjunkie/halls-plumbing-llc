@@ -1,10 +1,10 @@
 # Hall's Plumbing (Jerry Hall): everything Hot Diggity Digital has done
 
-One place for the whole history. Newest at the bottom. Updated 16 Dec 2026.
+One place for the whole history. Newest at the bottom. Updated 22 Dec 2026.
 (These notes are hidden from the public website; see "Privacy" at the end.)
 
 **Business:** Hall's Plumbing, LLC · 508 Cliff St, Danville VA 24540 · (434) 429-3005 ·
-hallsplumbingva@gmail.com · Virginia LLC since Aug 2013 · Google: 4.5 stars, 88 reviews
+hallsplumbingva@gmail.com · Virginia LLC since Aug 2013 · Google: 4.6 stars, 98 reviews (17 Dec)
 
 **Other files in this folder:**
 - `NOTES.md`: how the website is built, brand colors, where every fact came from
@@ -86,6 +86,31 @@ hallsplumbingva@gmail.com · Virginia LLC since Aug 2013 · Google: 4.5 stars, 8
 - **Paid pitch written:** `seo-geo-pitch-dec-2026.md`. **No more free work: Jerry pays a
   deposit before the next job starts.**
 
+## 17 December 2026
+
+- **Review count on the site:** 88 -> **98 reviews**, 4.5 -> **4.6 stars** (4 places on the page).
+- **Long dashes removed** from the site: Google title, the phone call bar, one FAQ question and two lines of text.
+- **Review check:** Jerry has replied to 17 of 98 (all recent 5-star). No reply yet on the 11 reviews
+  at 3 stars or below (3 to 7 years old), the 3 four-star ones, and 3 recent 5-star ones.
+- **Live checks:** Google listing still says "Open 24 hours", one owner photo (2018 logo). Google AI
+  says "24/7 emergency service". In Chatham, Google AI lists J A Holmes first and Jerry under
+  "nearby Danville". BBB still shows (434) 429-3004.
+- **Online plan for Jerry written** (not sent): `sales sheets\Halls-Plumbing-Online-Plan.pdf`, 2 pages,
+  plus the cover email. Google ads advice: no regular click ads; pay-per-call (Local Services) later,
+  after the listing is fixed. Item 7: a 30 to 60 second promo video at **$350** (price set by Josh;
+  not being made yet, needs Jerry's job clips or photos).
+- **Price suggestion (Claude, from market research):** setup $2,400 + $199/month; floor $1,800 + $149.
+  Josh has not decided.
+- **Heads-up:** the plan calls "Open 24 hours" wrong, but on 16 Dec Jerry said to keep Yelp at 24/7.
+  Settle his real hours with him before the plan goes out.
+
+## 22 December 2026: faster on phones
+
+- Fonts now come from the site itself instead of Google; logo file 247 KB -> 13 KB; all styling
+  built into the page (styles.css removed); phones keep fonts a year and images 30 days.
+- Phone speed score (Lighthouse, live site): **79 -> 96 to 97**. Main text shows in about 2.5 s (was 4.3 s).
+  Nothing about the look changed.
+
 ---
 
 ## Still open
@@ -97,6 +122,9 @@ hallsplumbingva@gmail.com · Virginia LLC since Aug 2013 · Google: 4.5 stars, 8
 | Pull his Search Console numbers, pitch the build + $100/month plan | Claude + Josh | ~5 Jan 2027 |
 | Email for Jerry (jerry@hallsplumbingllc.com) | Josh, with Jerry | next visit |
 | Fix Nextdoor (phone shows 434-429-3004, wrong hours) | part of paid build | after deposit |
+| Settle Jerry's real hours (24/7 or not), then send the online plan with a price | Josh | soon |
+| Promo video ($350) | Josh, with Jerry's clips | when Jerry says yes |
+| Replies to the 11 unhappy reviews (Jerry reads first) | Claude drafts | part of paid build |
 | Jerry's Google review for Hot Diggity | Josh, with Jerry | next visit |
 
 ## Things to double-check with Jerry
