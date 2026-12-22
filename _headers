@@ -1,6 +1,6 @@
-# The site is a handful of small files. Correctness beats shaving a request,
-# so the page and its styling always check with the server before being reused.
-# Images and the favicon rarely change and can be held.
+# The page (with its styling built in) always checks with the server before being reused,
+# so changes show up right away. Fonts never change (a new font gets a new file name),
+# so phones keep them for a year. Images keep for 30 days. (Each file is listed once: Cloudflare joins two matching rules together.)
 
 /
   Cache-Control: public, max-age=0, must-revalidate
@@ -8,11 +8,20 @@
 /index.html
   Cache-Control: public, max-age=0, must-revalidate
 
-/styles.css
-  Cache-Control: public, max-age=0, must-revalidate
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
 
-/assets/*
-  Cache-Control: public, max-age=86400
+/assets/logo-sm.png
+  Cache-Control: public, max-age=2592000
+
+/assets/logo.png
+  Cache-Control: public, max-age=2592000
+
+/assets/social-preview.png
+  Cache-Control: public, max-age=2592000
+
+/assets/favicon.svg
+  Cache-Control: public, max-age=2592000
 
 /robots.txt
   Cache-Control: public, max-age=3600
