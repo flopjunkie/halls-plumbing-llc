@@ -6,6 +6,11 @@
      sky    #91BDEA   (logo speed-bar) — accent only
    ========================================================================== */
 
+/* Fonts are hosted on this site (no trip to Google), latin letters only. Inter and Saira are free (OFL) fonts. */
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(assets/fonts/inter-latin.woff2) format('woff2'); }
+@font-face { font-family: 'Saira'; font-style: normal; font-weight: 500 700; font-display: swap; src: url(assets/fonts/saira-latin.woff2) format('woff2'); }
+@font-face { font-family: 'Saira'; font-style: italic; font-weight: 700 800; font-display: swap; src: url(assets/fonts/saira-italic-latin.woff2) format('woff2'); }
+
 :root {
   --navy-950: #070B14;
   --navy-900: #0B1120;
