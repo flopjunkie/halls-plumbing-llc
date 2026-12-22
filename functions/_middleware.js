@@ -9,7 +9,9 @@ export async function onRequest(context) {
     return Response.redirect(url.toString(), 301);
   }
   const path = decodeURIComponent(url.pathname).toLowerCase();
-  if ((path.endsWith(".md") || path.endsWith(".txt")) && !PUBLIC_TEXT.has(path)) {
+  // Work files that live in this folder but are not part of the website (22 Dec 2026).
+  const workFile = path.startsWith("/assets-src/") || path === "/hallplumbinglogo.webp" || path === "/.gitignore";
+  if (workFile || ((path.endsWith(".md") || path.endsWith(".txt")) && !PUBLIC_TEXT.has(path))) {
     return new Response("Not found", {
       status: 404,
       headers: { "X-Robots-Tag": "noindex" },

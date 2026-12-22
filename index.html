@@ -631,20 +631,21 @@ h1, h2, h3, h4 {
 .footer-brand p { margin: 0 0 10px; max-width: 34ch; }
 .footer-brand .cred {
   font-family: var(--font-head); font-weight: 700; letter-spacing: .13em;
-  text-transform: uppercase; font-size: .74rem; color: var(--silver-600);
+  text-transform: uppercase; font-size: .74rem; color: var(--silver-500);
 }
-.footer-col h4 {
+.footer-col .footer-h {
+  font-family: var(--font-head); font-weight: 700; line-height: 1.04;
   color: var(--silver-300); font-size: .78rem; letter-spacing: .15em;
   text-transform: uppercase; margin-bottom: 14px;
 }
-.footer-col h4.mt { margin-top: 28px; }
+.footer-col .footer-h.mt { margin-top: 28px; }
 .footer-col p { margin: 0 0 9px; }
 .footer-col a { color: var(--silver-400); text-decoration: none; transition: color .2s var(--ease); }
 .footer-col a:hover { color: var(--sky); }
 .footer-base {
   border-top: 1px solid rgba(195,194,196,.12); padding-top: 24px;
   display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between;
-  font-size: .82rem; color: var(--silver-600);
+  font-size: .82rem; color: var(--silver-500);
 }
 
 /* ── sticky mobile call bar ────────────────────────────────────────────── */
@@ -887,7 +888,7 @@ h1, h2, h3, h4 {
 
 /* ── build credit ──────────────────────────────────────────────────────── */
 /* Quiet on purpose. Nothing here should compete with the call button. */
-.built-by { color: var(--silver-600); }
+.built-by { color: var(--silver-500); }
 .built-by a {
   color: var(--silver-400);
   text-decoration: none;
@@ -1364,13 +1365,13 @@ h1, h2, h3, h4 {
       <p class="cred">Licensed &middot; Bonded &middot; Insured</p>
     </div>
     <div class="footer-col">
-      <h4>Contact</h4>
+      <p class="footer-h">Contact</p>
       <p><a href="tel:+14344293005">(434) 429-3005</a></p>
       <p><a href="mailto:hallsplumbingva@gmail.com">hallsplumbingva@gmail.com</a></p>
       <p>Danville, VA 24540</p>
     </div>
     <div class="footer-col">
-      <h4>Quick links</h4>
+      <p class="footer-h">Quick links</p>
       <p><a href="#services">Services</a> &middot; <a href="#wells">Wells</a> &middot; <a href="#area">Service area</a> &middot; <a href="#faq">FAQ</a></p>
     </div>
   </div>
